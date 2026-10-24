@@ -98,15 +98,7 @@ The Synth.Eye application provides a full-screen user interface optimized for 4K
 
     - **Front side (object_id = 0):** Hough-circle detection on the binary green mask for sub-pixel-accurate circle fitting. An additional counterbore-ring search is performed around each detected inner hole.
 
-<p align="center">
-  <img src=https://github.com/rparak/Synth_Eye/blob/main/images/Image_6.png width="1200">
-</p>
-
     - **Back side (object_id = 1):** Contour-based detection with `cv2.minEnclosingCircle` and relaxed diameter thresholds to handle partially visible or distorted hole profiles.
-
-<p align="center">
-  <img src=https://github.com/rparak/Synth_Eye/blob/main/images/Image_7.png width="1200">
-</p>
 
     All measured values are reported in the System Logger. The Camera View is updated with an annotated result image: the bounding rectangle is drawn in **orange** (PASS) or **red** (FAIL).
 
