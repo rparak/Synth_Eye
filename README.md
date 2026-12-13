@@ -282,13 +282,6 @@ conda activate env_synth_eye
 
 The system is now ready for synthetic data generation, experimentation, and model training.
 
-## TODO
-
-- Improve the light configuration to better support rectangular objects.
-- Remove the `time.sleep(10)` delay from `gen_synthetic_data.py`.
-- Ensure proper handling of label `.txt` files:
-  - If a label file already exists for a given index, delete or overwrite it instead of appending new bounding boxes to the existing file.
-
 ## Related Projects
 
 - **[Synth.Eye GAN](https://github.com/rparak/Synth_Eye_GAN)** — A data-driven extension of this project that replaces the physics-based Blender rendering pipeline with **generative adversarial networks (StyleGAN2-ADA)**. Instead of virtualizing cameras, lighting, and materials to render synthetic images, Synth.Eye GAN learns the visual distribution of real industrial parts and surface defects directly from data, generating photorealistic images orders of magnitude faster than traditional rendering. It reuses the same YOLO training and PyQt5 inspection workflow as Synth.Eye, making it a drop-in, GPU-accelerated alternative synthetic data source for the same industrial vision pipeline.
